@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "poppins";
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #fcfcff;
+}
+.container{
+    width: 450px;
+    background-color: #ffffff;
+    box-shadow: 1px 1px 30px rgba(0, 0, 0, 0.062);
+    position: relative;
+    border-radius: 10px;
+    height: 500px;
+
+    & .top-bar{
+        & .steps-bar{
+            background-color: #fcfcff;
+            padding: 7px;
+            border-radius: 60px;
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            & > div:not(.indicator){
+                text-align: center;
+                padding: 10px;
+                width: calc(100% / 3);
+                background-color: red;
+            }
+            & > .indicator{
+                background-color: #f5f5ff;
+                border-radius: 90px;
+                padding: 10px;
+                position: absolute;
+                width: calc(100% / 3);
+                height: 100%;
+            }
+        }
+    }
+}
